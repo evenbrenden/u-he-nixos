@@ -6,6 +6,7 @@
   libuuid,
   libxcb-keysyms,
   libxcb-util,
+  libxcb-cursor,
   glib,
   gtk3,
   pluginName,
@@ -25,6 +26,7 @@ stdenv.mkDerivation {
     libuuid
     libxcb-keysyms
     libxcb-util
+    libxcb-cursor
     glib
     gtk3
   ];

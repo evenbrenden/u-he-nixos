@@ -60,8 +60,7 @@
   # Freeware
   zebralette3 = {
     url = "https://dl.u-he.com/releases/Zebralette3_300_20399_Linux.tar.xz";
-    hash = "sha256-3zTRzOZxJwKJTTy97/HDq3RlFCY407zILIbrXuAuxYA=
-";
+    hash = "sha256-3zTRzOZxJwKJTTy97/HDq3RlFCY407zILIbrXuAuxYA=";
   };
   podolski = {
     url = "https://dl.u-he.com/releases/Podolski_123_12092_Linux.tar.xz";

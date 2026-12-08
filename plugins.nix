@@ -3,8 +3,8 @@
 
   ## Synthesizers
   zebra3 = {
-    url = "https://dl.u-he.com/releases/Zebra3_300_21799_Linux.tar.xz";
-    hash = "sha256-gPvvtEzu1M9MNOOelG/4H99as8Wtq2CUm8ZyvY1fpmY=";
+    url = "https://dl.u-he.com/releases/Zebra3_302_22175_Linux.tar.xz";
+    hash = "sha256-3YgmXRFqkYAAkJhmfb3+kG9eDrY0imXlXgOBMNOGh3A=";
   };
   diva = {
     url = "https://dl.u-he.com/releases/Diva_148_16519_Linux.tar.xz";

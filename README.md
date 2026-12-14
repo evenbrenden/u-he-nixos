@@ -8,7 +8,11 @@ u-he Linux plugins read their resources (like fonts and images) from `~/.u-he/<P
 ./install.sh diva
 ```
 
+The plugin must be uninstalled manually.
+
 ## How it works
 
 1. A derivation is built by auto-patching plugin binaries with a set of dependencies that are common to all the current plugins.
-2. A plugin is installed to your home directory using the shipped installer. Because it is not installed to your Nix store, you run the risk of dependencies being garbage collected. This also means that the plugin must be uninstalled manually.
+2. A plugin is installed to your home directory using the shipped installer.
+
+Because it is not installed to your Nix store, you run the risk of dependencies being garbage collected. This can be worked around with e.g. `system.extraDependencies`.
